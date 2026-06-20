@@ -1,0 +1,12 @@
+out/
+target/
+*.class
+data/
+.agents/
+.codex/
+lib/
+.idea/
+.vscode/
+*.log
+db/*.db
+db/*.sqlite
